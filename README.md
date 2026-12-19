@@ -9,7 +9,7 @@ Currently Learning
 - C++ and Python
 
 Upcoming Projects
-- 
+- ...
 
 Connect With Me
 - LinkedIn: www.linkedin.com/in/liam-gu-b6a88b437
