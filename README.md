@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm a student interested in learning about human biology and applying that knowledge to improve people's lives. I have completed my first-term Biomedical Engineering at the University of Waterloo and looking to transfer to the second-year UBC Biomedical Engineering in September 2028. 
+I'm a student interested in learning about human biology and applying that knowledge to improve people's lives. Exploring the field of drug delivery and tissue engineering is my core interest at this point. 
 
 Have Completed
 - Fundamentals of biomedical engineering at the University of Waterloo 1A.
@@ -9,7 +9,7 @@ Currently Learning
 - C++ and Python
 
 Upcoming Projects
-- Developing an ECG Heart Rate Analyzer
+- 
 
 Connect With Me
 - LinkedIn: www.linkedin.com/in/liam-gu-b6a88b437
