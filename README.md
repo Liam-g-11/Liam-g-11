@@ -7,6 +7,7 @@ Have Completed
 
 Currently Learning
 - C++ and Python
+- Machine Learning and Underlying Mechanisms of Generative AI. 
 
 Upcoming Projects
 - ...
